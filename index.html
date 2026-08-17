@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Where and How to Request Your Constancia de Situación Fiscal in Mexico</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#142B20;
+    --paper:#F1F3EA;
+    --paper-2:#E7EBDC;
+    --card:#FBFBF6;
+    --gold:#B8862B;
+    --gold-dark:#8C6620;
+    --stamp:#A23B2E;
+    --line:#C7CDBB;
+    --muted:#5C6357;
+    --white:#FBFBF6;
+    --max:1120px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Inter',sans-serif;
+    font-size:17px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{
+    font-family:'Fraunces',serif;
+    color:var(--ink);
+    margin:0 0 .4em 0;
+    letter-spacing:-0.01em;
+  }
+  a{color:inherit;}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 32px;}
+  .eyebrow{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:12px;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    color:var(--gold-dark);
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:14px;
+  }
+  .eyebrow::before{
+    content:"";
+    width:22px;height:1px;
+    background:var(--gold-dark);
+    display:inline-block;
+  }
+  .link-inline{
+    color:var(--gold-dark);
+    text-decoration:none;
+    border-bottom:1.5px solid var(--gold);
+    font-weight:600;
+    padding-bottom:1px;
+    transition:color .15s ease, border-color .15s ease;
+  }
+  .link-inline:hover{color:var(--stamp);border-color:var(--stamp);}
+
+  /* ---------- HEADER ---------- */
+  header{
+    border-bottom:1px solid var(--line);
+    background:var(--paper);
+    position:sticky;
+    top:0;
+    z-index:50;
+    backdrop-filter:blur(6px);
+  }
+  header .wrap{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    height:64px;
+  }
+  .wordmark{
+    font-family:'IBM Plex Mono',monospace;
+    font-weight:500;
+    font-size:15px;
+    letter-spacing:.04em;
+    display:flex;
+    align-items:center;
+    gap:8px;
+    color:var(--ink);
+    text-decoration:none;
+  }
+  .wordmark .dot{
+    width:8px;height:8px;border-radius:50%;
+    background:var(--stamp);
+    display:inline-block;
+  }
+  nav ul{
+    list-style:none;
+    display:flex;
+    gap:32px;
+    margin:0;padding:0;
+  }
+  nav a{
+    font-size:14px;
+    text-decoration:none;
+    color:var(--muted);
+    font-weight:500;
+    transition:color .15s ease;
+  }
+  nav a:hover{color:var(--stamp);}
+
+  /* ---------- HERO ---------- */
+  .hero{
+    padding:96px 0 80px;
+    border-bottom:1px solid var(--line);
+    background:
+      radial-gradient(circle at 85% 15%, rgba(184,134,43,.10), transparent 45%),
+      var(--paper);
+  }
+  .hero .wrap{
+    display:grid;
+    grid-template-columns:1.1fr .9fr;
+    gap:64px;
+    align-items:center;
+  }
+  .hero h1{
+    font-size:clamp(2.2rem, 3.6vw, 3.1rem);
+    font-weight:600;
+    line-height:1.08;
+  }
+  .hero h1 em{
+    font-style:italic;
+    font-weight:500;
+    color:var(--stamp);
+  }
+  .hero p.lede{
+    font-size:19px;
+    color:var(--ink);
+    max-width:56ch;
+    margin-top:22px;
+  }
+  .hero p.lede + p{
+    color:var(--muted);
+    max-width:56ch;
+    margin-top:14px;
+    font-size:16px;
+  }
+
+  /* ---------- ROUTE DIAGRAM (signature element) ---------- */
+  .route-frame{
+    position:relative;
+    background:var(--card);
+    border:1px dashed var(--line);
+    border-radius:6px;
+    padding:32px 26px;
+  }
+  .route-frame .cap{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:10px;
+    letter-spacing:.12em;
+    color:var(--muted);
+    text-transform:uppercase;
+    margin-bottom:22px;
+  }
+  .route{position:relative;padding-left:26px;}
+  .route::before{
+    content:"";
+    position:absolute;
+    left:7px; top:8px; bottom:8px;
+    width:2px;
+    background:repeating-linear-gradient(to bottom, var(--line) 0 6px, transparent 6px 11px);
+  }
+  .route-step{
+    position:relative;
+    padding-bottom:26px;
+  }
+  .route-step:last-child{padding-bottom:0;}
+  .route-step::before{
+    content:"";
+    position:absolute;
+    left:-26px; top:2px;
+    width:14px; height:14px;
+    border-radius:50%;
+    background:var(--card);
+    border:2px solid var(--line);
+  }
+  .route-step.primary::before{
+    border-color:var(--gold);
+    background:var(--gold);
+  }
+  .route-step h3{
+    font-family:'Inter',sans-serif;
+    font-size:15px;
+    font-weight:600;
+    margin:0 0 3px 0;
+    display:flex;
+    align-items:center;
+    gap:8px;
+  }
+  .route-step .badge{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:9.5px;
+    letter-spacing:.06em;
+    text-transform:uppercase;
+    background:var(--gold);
+    color:var(--white);
+    padding:2px 8px;
+    border-radius:10px;
+  }
+  .route-step p{
+    font-size:14px;
+    color:var(--muted);
+    margin:0;
+  }
+
+  /* ---------- SECTION SHELL ---------- */
+  section.block{
+    padding:72px 0;
+    border-bottom:1px solid var(--line);
+  }
+  section.block .wrap{
+    display:grid;
+    grid-template-columns:280px 1fr;
+    gap:56px;
+  }
+  section.block h2{
+    font-size:1.65rem;
+    font-weight:600;
+    position:sticky;
+    top:88px;
+  }
+  section.block .content p{margin:0 0 18px 0;color:var(--ink);}
+  section.block .content p:last-child{margin-bottom:0;}
+  .content strong{color:var(--ink);}
+  section.block:nth-of-type(even){background:var(--paper-2);}
+
+  /* ---------- WARNING / AVOID BOX ---------- */
+  .warn{
+    background:var(--ink);
+    color:var(--paper);
+    border-radius:6px;
+    padding:30px 32px;
+    position:relative;
+    overflow:hidden;
+  }
+  .warn::before{
+    content:"";
+    position:absolute;
+    right:-36px; top:-36px;
+    width:150px;height:150px;
+    border:1px dashed rgba(241,243,234,.22);
+    border-radius:50%;
+  }
+  .warn .eyebrow{color:var(--stamp);}
+  .warn .eyebrow::before{background:var(--stamp);}
+  .warn p{color:var(--paper);opacity:.92;position:relative;z-index:1;margin:0;}
+  .warn p strong{color:#E7A08E;}
+
+  /* ---------- STEP LIST (numbered — genuinely sequential) ---------- */
+  .steps{counter-reset:step;margin-top:6px;}
+  .step{
+    display:grid;
+    grid-template-columns:40px 1fr;
+    gap:16px;
+    padding:16px 0;
+    border-bottom:1px solid var(--line);
+  }
+  .step:last-child{border-bottom:none;}
+  .step .num{
+    counter-increment:step;
+    font-family:'Fraunces',serif;
+    font-size:22px;
+    font-weight:600;
+    color:var(--gold-dark);
+  }
+  .step .num::before{content:counter(step);}
+  .step h3{font-size:16px;font-weight:600;margin:0 0 4px 0;}
+  .step p{font-size:15px;color:var(--muted);margin:0;}
+
+  /* ---------- CARD GRID (bring list, compare) ---------- */
+  .grid-2{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:18px;
+    margin-top:8px;
+  }
+  .card-mini{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:4px;
+    padding:22px 22px 20px;
+  }
+  .card-mini .tag{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:11px;
+    letter-spacing:.1em;
+    text-transform:uppercase;
+    color:var(--gold-dark);
+    display:block;
+    margin-bottom:10px;
+  }
+  .card-mini p{font-size:15px;color:var(--muted);margin:0;}
+  .card-mini h3{font-size:1.05rem;margin-bottom:6px;font-weight:600;}
+
+  .checklist{list-style:none;margin:14px 0 0;padding:0;}
+  .checklist li{
+    position:relative;
+    padding-left:28px;
+    margin-bottom:12px;
+    font-size:15px;
+    color:var(--ink);
+  }
+  .checklist li::before{
+    content:"";
+    position:absolute;
+    left:0; top:4px;
+    width:14px;height:14px;
+    border:1.5px solid var(--gold);
+    border-radius:3px;
+  }
+
+  /* ---------- CLOSING ---------- */
+  .closing{
+    padding:88px 0;
+    text-align:center;
+    background:var(--paper);
+  }
+  .closing h2{
+    font-size:clamp(1.8rem,3vw,2.4rem);
+    max-width:760px;
+    margin:0 auto 18px;
+  }
+  .closing p{
+    max-width:600px;
+    margin:0 auto;
+    color:var(--muted);
+    font-size:16.5px;
+  }
+
+  /* ---------- FOOTER ---------- */
+  footer{
+    background:var(--ink);
+    color:var(--paper);
+    padding:48px 0 32px;
+  }
+  footer .wrap{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    flex-wrap:wrap;
+    gap:24px;
+  }
+  footer .wordmark{color:var(--paper);}
+  footer .tagline{
+    font-size:14px;
+    color:rgba(241,243,234,.65);
+    margin-top:8px;
+    max-width:36ch;
+  }
+  .social{display:flex;gap:14px;}
+  .social a{
+    width:36px;height:36px;
+    border:1px solid rgba(241,243,234,.25);
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:var(--paper);
+    text-decoration:none;
+    transition:background .15s ease, border-color .15s ease;
+  }
+  .social a:hover{background:rgba(241,243,234,.1);border-color:var(--gold);}
+  .social svg{width:16px;height:16px;fill:currentColor;}
+  .foot-bottom{
+    border-top:1px solid rgba(241,243,234,.15);
+    margin-top:36px;
+    padding-top:20px;
+    font-size:13px;
+    color:rgba(241,243,234,.55);
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:10px;
+  }
+
+  @media (max-width:860px){
+    .hero .wrap{grid-template-columns:1fr;}
+    section.block .wrap{grid-template-columns:1fr;gap:20px;}
+    section.block h2{position:static;}
+    .grid-2{grid-template-columns:1fr;}
+    .step{grid-template-columns:32px 1fr;}
+    nav{display:none;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a href="#top" class="wordmark"><span class="dot"></span>CSF · GUÍA FISCAL</a>
+    <nav>
+      <ul>
+        <li><a href="#canal">Canal oficial</a></li>
+        <li><a href="#pasos">Pasos</a></li>
+        <li><a href="#evitar">Qué evitar</a></li>
+        <li><a href="#oficina">Visita en persona</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Requesting Your Document</p>
+      <h1>Where and how to request your <em>Constancia de Situación Fiscal</em></h1>
+      <p class="lede">For every taxpayer who has never gone through the process before, one of the first questions is disarmingly simple — <a class="link-inline" href="https://www.dropbox.com/scl/fi/j0lxdqp9qezfh90rxxyl2/Things-People-Get-Wrong-About-the-Constancia-de-Situaci-n-Fiscal.pdf?rlkey=ksbtfuj3s751gcjpo6foypms1&st=axlicvtc&dl=0" target="_blank" rel="noopener">constancia de situacion fiscal donde se saca</a>: where exactly do you go, and what channels are actually available?</p>
+      <p>The answer has become considerably more straightforward in recent years, but there are still a few distinct paths worth understanding depending on your situation.</p>
+    </div>
+    <div class="route-frame">
+      <p class="cap">Available channels</p>
+      <div class="route">
+        <div class="route-step primary">
+          <h3>SAT online portal <span class="badge">Fastest</span></h3>
+          <p>Authenticate, generate, download — a few minutes, start to finish.</p>
+        </div>
+        <div class="route-step">
+          <h3>In-person at a SAT office</h3>
+          <p>For lost credentials or identity issues that can't be solved remotely.</p>
+        </div>
+        <div class="route-step">
+          <h3>Authorized accountant</h3>
+          <p>Delegated generation, once representative access is on file.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="canal">
+  <div class="wrap">
+    <h2>The primary channel:<br>SAT's official portal</h2>
+    <div class="content">
+      <p>For the overwhelming majority of taxpayers, the answer is simple: <strong>SAT's own official website</strong>. This is the sole authoritative source for generating the document, and it's designed to be accessible to any registered taxpayer with valid login credentials. There's no need to search for alternative platforms or third-party services — the entire process, from authentication to final PDF download, happens directly through SAT's own digital infrastructure.</p>
+      <p>This centralization is intentional. By keeping document generation exclusively within its own official system, SAT ensures the integrity and security of taxpayer data, while also making the verification process — through embedded QR codes and folio numbers — reliable for any institution checking the document's authenticity later.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="oficina">
+  <div class="wrap">
+    <h2>In-person requests:<br>when and why</h2>
+    <div class="content">
+      <p>While the online portal handles the vast majority of requests, in-person visits to a SAT office remain an option for taxpayers who face access issues — lost credentials, technical difficulties, or situations requiring additional identity verification that can't be resolved remotely. If you find yourself in this position, bringing a valid government-issued ID and your RFC to a local office is generally sufficient for staff to assist you directly.</p>
+      <p>That said, in-person requests typically take more time than the instant digital process, both due to potential wait times and the more manual nature of in-office service. For anyone with working online credentials, the digital route remains dramatically faster.</p>
+      <div class="grid-2">
+        <div class="card-mini">
+          <span class="tag">What to bring</span>
+          <ul class="checklist">
+            <li>A valid, current government-issued ID</li>
+            <li>Your RFC — written down in case lookups are slow</li>
+            <li>Proof of the issue prompting an in-person visit</li>
+          </ul>
+        </div>
+        <div class="card-mini">
+          <span class="tag">Wait times</span>
+          <p>Office wait times vary by season, location, and local demand. Visiting shortly before major filing deadlines often means longer waits — if your situation isn't urgent, a quieter time makes the visit considerably more efficient.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <h2>Through an accountant<br>or authorized representative</h2>
+    <div class="content">
+      <p>Business owners and individuals who work with an accountant often find that their advisor can generate this document on their behalf, provided the accountant has been formally authorized through SAT's system to act as a representative. This can be a convenient option for taxpayers who prefer to delegate routine administrative tasks, though it does require that authorization already be properly established beforehand.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="evitar">
+  <div class="wrap">
+    <h2>What you<br>should avoid</h2>
+    <div class="content">
+      <div class="warn">
+        <p class="eyebrow">Be cautious</p>
+        <p>Be wary of any third-party website, app, or service claiming to generate your fiscal documentation outside of SAT's official channels — especially if they request payment for what is, through the official portal, a <strong>completely free service</strong>. Legitimate document generation never requires a fee directly from SAT, and any service asking for sensitive credentials outside the official domain should be treated with significant caution.</p>
+      </div>
+      <p style="margin-top:20px;">Requesting your <a class="link-inline" href="https://constanciadeesituacionfiscal.mx/" target="_blank" rel="noopener">constancia de situacion fiscal en linea</a> remains, by far, the fastest and most convenient option available to nearly every registered taxpayer.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="pasos">
+  <div class="wrap">
+    <h2>A step-by-step<br>overview</h2>
+    <div class="content">
+      <p>For most people, the process boils down to a short, repeatable sequence that typically takes just a few minutes once you're familiar with the platform's layout.</p>
+      <div class="steps">
+        <div class="step"><span class="num"></span><div><h3>Access SAT's official portal</h3><p>Go directly to the official domain — never a third-party mirror.</p></div></div>
+        <div class="step"><span class="num"></span><div><h3>Authenticate</h3><p>Log in using your RFC and either your Contraseña or e.firma.</p></div></div>
+        <div class="step"><span class="num"></span><div><h3>Navigate to the service</h3><p>Find the constancia generation option within your account dashboard.</p></div></div>
+        <div class="step"><span class="num"></span><div><h3>Review the preview</h3><p>Confirm your regime, obligations, and address are current.</p></div></div>
+        <div class="step"><span class="num"></span><div><h3>Download the PDF</h3><p>Save the final document with its embedded QR code and folio number.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <h2>Regional<br>considerations</h2>
+    <div class="content">
+      <p>While the digital process works identically regardless of where in Mexico you're located, taxpayers in more remote areas with limited internet access may find in-person visits to a regional SAT office more practical in certain circumstances. It's worth checking the operating hours and specific services available at your nearest office if you anticipate needing this alternative route.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <h2>Why knowing the<br>right channel matters</h2>
+    <div class="content">
+      <p>Confusion about where to obtain official tax documentation can lead taxpayers down unnecessary detours — searching through unofficial forums, misunderstanding which platform to trust, or wasting time on services that don't actually provide what's needed. Establishing early on that SAT's own official portal is the definitive, reliable, and free channel for this specific document removes that uncertainty entirely.</p>
+      <p>Knowing exactly where and how to request your fiscal status document is one of the simplest yet most valuable pieces of practical knowledge for anyone operating within <a class="link-inline" href="https://www.slideshare.net/slideshow/things-people-get-wrong-about-the-constancia-de-situacion-fiscal/288055476?utm_source=clipboard_share_button&utm_campaign=slideshare_make_sharing_viral_v2&utm_variation=variant&utm_medium=share" target="_blank" rel="noopener">Mexico's tax system</a>, whether you're handling your first freelance contract or managing an established business.</p>
+    </div>
+  </div>
+</section>
+
+<section class="closing">
+  <div class="wrap">
+    <p class="eyebrow" style="justify-content:center;">Building familiarity over time</p>
+    <h2>The first time can feel unfamiliar. Because the channel and process stay consistent, every request after that gets easier.</h2>
+    <p>Taxpayers who generate this document regularly — freelancers with multiple clients, business owners managing ongoing banking relationships — often find that what once took genuine effort to figure out becomes a quick, almost automatic task after just a couple of successful attempts. The long-term trend is clear: full digital self-service, with in-person and representative-assisted options serving primarily as fallbacks for edge cases.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a href="#top" class="wordmark"><span class="dot" style="background:#B8862B;"></span>CSF · GUÍA FISCAL</a>
+      <p class="tagline">Plain-language notes on Mexican tax terminology for founders, freelancers, and newcomers.</p>
+    </div>
+    <div class="social">
+      <a href="#" aria-label="X / Twitter" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M18.9 2H22l-7.6 8.7L23.3 22h-7.2l-5.6-6.9L4 22H1l8.1-9.3L0.7 2h7.4l5.1 6.3L18.9 2Zm-1.3 18h2L6.5 4H4.4l13.2 16Z"/></svg>
+      </a>
+      <a href="#" aria-label="LinkedIn" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.7h.1c.5-1 1.9-2.1 4-2.1 4.2 0 5 2.8 5 6.4V21h-4v-5.4c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21h-4V9Z"/></svg>
+      </a>
+      <a href="#" aria-label="Facebook" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M13.5 22v-8.5H16l.4-3.3h-2.9V8.1c0-.9.3-1.6 1.7-1.6H16V3.5c-.3 0-1.4-.1-2.6-.1-2.6 0-4.4 1.6-4.4 4.5v2.3H6.5v3.3H9V22h4.5Z"/></svg>
+      </a>
+      <a href="#" aria-label="Instagram" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M12 2.2c2.7 0 3 0 4 .05 1 .05 1.7.2 2.3.45.6.24 1.1.56 1.6 1.06.5.5.82 1 1.06 1.6.25.6.4 1.3.45 2.3.05 1 .05 1.3.05 4s0 3-.05 4c-.05 1-.2 1.7-.45 2.3-.24.6-.56 1.1-1.06 1.6-.5.5-1 .82-1.6 1.06-.6.25-1.3.4-2.3.45-1 .05-1.3.05-4 .05s-3 0-4-.05c-1-.05-1.7-.2-2.3-.45a4.3 4.3 0 0 1-1.6-1.06 4.3 4.3 0 0 1-1.06-1.6c-.25-.6-.4-1.3-.45-2.3-.05-1-.05-1.3-.05-4s0-3 .05-4c.05-1 .2-1.7.45-2.3.24-.6.56-1.1 1.06-1.6.5-.5 1-.82 1.6-1.06.6-.25 1.3-.4 2.3-.45 1-.05 1.3-.05 4-.05Zm0 1.8c-2.6 0-2.9 0-4 .05-.8.04-1.3.16-1.6.27-.4.16-.7.34-1 .64-.3.3-.48.6-.64 1-.11.3-.23.8-.27 1.6-.05 1.1-.05 1.4-.05 4s0 2.9.05 4c.04.8.16 1.3.27 1.6.16.4.34.7.64 1 .3.3.6.48 1 .64.3.11.8.23 1.6.27 1.1.05 1.4.05 4 .05s2.9 0 4-.05c.8-.04 1.3-.16 1.6-.27.4-.16.7-.34 1-.64.3-.3.48-.6.64-1 .11-.3.23-.8.27-1.6.05-1.1.05-1.4.05-4s0-2.9-.05-4c-.04-.8-.16-1.3-.27-1.6a2.5 2.5 0 0 0-.64-1 2.5 2.5 0 0 0-1-.64c-.3-.11-.8-.23-1.6-.27-1.1-.05-1.4-.05-4-.05Zm0 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 1.8a3.2 3.2 0 1 0 0 6.4 3.2 3.2 0 0 0 0-6.4Zm5.2-2a1.15 1.15 0 1 1 0 2.3 1.15 1.15 0 0 1 0-2.3Z"/></svg>
+      </a>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 CSF · Guía Fiscal. Educational content — not tax advice.</span>
+    <span>Constancia de Situación Fiscal · SAT México</span>
+  </div>
+</footer>
+
+</body>
+</html>
+
+
